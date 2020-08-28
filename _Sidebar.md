@@ -1,4 +1,6 @@
-* [Home](https://github.com/stechy1/diplomka-backend/wiki)
+<details><summary>[[Home]]</summary>
+
+</details>
 
 <details><summary>[[Experiments]]</summary>
 
