@@ -5,6 +5,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Description: retrieves all available experiments for one user
 * Method: **GET**
 * Access point:  **/**
+* Authentication: **NOT REQUIRED**
 * Return value: `Experiment[]`
 * Error codes: -
 
@@ -15,6 +16,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Parameters: 
   * name: name of an experiment
   * id: optional parameter; can contain `ID of an experiment` or value `new`
+* Authentication: **NOT REQUIRED**
 * Return value: `ResponseObject<{ exists: boolean }>`
 * Error codes: -
 
@@ -24,6 +26,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Access point:  **/multimedia/:id**
 * Parameters:
   * id: `ID of an experiment`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<{ audio: {}; image: {} }>`
 * Error codes:
   *  10300 - experiment ID not found
@@ -33,6 +36,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Description: validate selected experiment
 * Method: **GET**
 * Access point:  **/validate**
+* Authentication: **NOT REQUIRED**
 * Return value: `ResponseObject<boolean>`
 * Error codes:
 
@@ -42,6 +46,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Access point:  **sequences-for-experiment/:id**
 * Parameters:
   * id: `ID of an experiment`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<Sequence[]>`
 * Error codes: -
 
@@ -53,6 +58,7 @@ The Experiment's base access point has address: `'/api/experiments'`
   * id: `ID of an experiment`
   * name: `name of new sequence`
   * size: `size of new sequence`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<Sequence>`
 * Error codes:
   * 10300 - experiment ID not found
@@ -66,6 +72,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Access point: **/:id**
 * Parameters:
   * id: `ID of an experiment`
+* Authentication: **NOT REQUIRED**
 * Return value: `ResponseObject<Experiment>`
 * Error codes:
   * 10300 - experiment ID not found
@@ -75,6 +82,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Method: **POST**
 * Access point: **/**
 * Body: `Experiment`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<Experiment>`
 * Error codes:
   * 10301 - experiment was not created
@@ -85,6 +93,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Method: **PATCH**
 * Access point: **/**
 * Body: `Experiment`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<Experiment>`
 * Error codes:
   * 10300 - experiment ID not found
@@ -97,6 +106,7 @@ The Experiment's base access point has address: `'/api/experiments'`
 * Access point: **/:id**
 * Parameters:
   * id: `ID of an experiment`
+* Authentication: **REQUIRED**
 * Return value: `ResponseObject<Experiment>`
 * Error codes:
   * 10300 - experiment ID not found
