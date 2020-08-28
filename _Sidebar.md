@@ -4,7 +4,7 @@
 
 <details><summary>[[Experiments]]</summary>
 
-  * [Controller](https://github.com/stechy1/diplomka-backend/wiki/Experiments)
+  * [Controller](https://github.com/stechy1/diplomka-backend/wiki/Experiments-controller)
       * [All](https://github.com/stechy1/diplomka-backend/wiki/Experiments-controller-all)
       * [NameExists](https://github.com/stechy1/diplomka-backend/wiki/Experiments-controller-nameExists)
       * [UsedOutputMultimedia](https://github.com/stechy1/diplomka-backend/wiki/Experiments-controller-usedOutputMultimedia)
