@@ -1,0 +1,23 @@
+Description: process for creating new experiment
+
+## Command class
+`ExperimentDeleteCommand`
+
+## Handler class
+`class ExperimentDeleteHandler implements ICommandHandler<ExperimentDeleteCommand, void>`
+
+## Parameters
+| Name         	| Type   	| Mandatory 	|
+|--------------	|--------	|-----------	|
+| experimentID 	| number 	| true      	|
+| userID       	| number 	| true      	|
+
+## Return value
+`void`
+
+## Exceptions
+* ExperimentIdNotFoundException
+* ExperimentWasNotDeletedException
+
+## Workflow
+![Diagram workflow](https://raw.githubusercontent.com/stechy1/diplomka-backend/wiki/images/experiments/command/experiments-command-delete.svg)
