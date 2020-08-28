@@ -30,7 +30,7 @@
       * [x] [Insert](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-insert)
       * [x] [Update](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-update)
       * [x] [Delete](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-delete)
-      * [ ] [Validate](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-validate)
+      * [x] [Validate](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-validate)
       * [ ] [RegisterDto](https://github.com/stechy1/diplomka-backend/wiki/Experiments-command-registerDto)
   * [ ] [Events](https://github.com/stechy1/diplomka-backend/wiki/Experiments-events)
       * [ ] [ExperimentWasCreated](https://github.com/stechy1/diplomka-backend/wiki/Experiments-event-experimentWasCreated)
