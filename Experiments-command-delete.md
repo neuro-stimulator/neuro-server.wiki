@@ -1,4 +1,4 @@
-Description: process for creating new experiment
+Description: process for deleting existing experiment
 
 ## Command class
 `ExperimentDeleteCommand`
