@@ -1,5 +1,3 @@
-# Experiments - all
-
 Description: retrieves all available experiments for one user
 
 ## Workflow
