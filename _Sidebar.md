@@ -1,6 +1,6 @@
 * [Home](https://github.com/stechy1/diplomka-backend/wiki)
 * [Experiments](https://github.com/stechy1/diplomka-backend/wiki/Experiments)
-  * [all](https://github.com/stechy1/diplomka-backend/wiki/Experiments)
+  * [all](https://github.com/stechy1/diplomka-backend/wiki/Experiments-all)
   * [nameExists](https://github.com/stechy1/diplomka-backend/wiki/Experiments-nameExists)
   * [usedOutputMultimedia](https://github.com/stechy1/diplomka-backend/wiki/Experiments-usedOutputMultimedia)
   * [validate](https://github.com/stechy1/diplomka-backend/wiki/Experiments-validate)
