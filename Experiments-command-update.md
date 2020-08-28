@@ -17,7 +17,8 @@ Description: process for updating existing experiment
 
 ## Exceptions
 * ExperimentNotValidException
+* ExperimentIdNotFoundException
 * ExperimentWasNotUpdatedException
 
 ## Workflow
-![Diagram workflow](https://raw.githubusercontent.com/stechy1/diplomka-backend/wiki/images/experiments/command/experiments-command-insert.svg)
+![Diagram workflow](https://raw.githubusercontent.com/stechy1/diplomka-backend/wiki/images/experiments/command/experiments-command-update.svg)
