@@ -6,6 +6,9 @@ Description: get experiment by ID
 ## Handler class
 `class ExperimentByIdHandler implements IQueryHandler<ExperimentByIdQuery, Experiment>`
 
+## Dependencies
+* [ExperimentsService](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
+
 ## Parameters
 | Name       	| Type       	| Mandatory 	|
 |------------	|------------	|-----------	|
