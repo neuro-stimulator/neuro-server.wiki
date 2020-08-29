@@ -41,7 +41,7 @@
       * [x] [ExperimentById](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentById)
       * [x] [ExperimentMultimedia](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentMultimedia)
       * [x] [ExperimentNameExists](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentNameExists)
-      * [ ] [ExperimentsAll](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentsAll)
+      * [x] [ExperimentsAll](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentsAll)
       * [ ] [ExperimentsFiltered](https://github.com/stechy1/diplomka-backend/wiki/Experiments-query-experimentsFiltered)
   * [x] [Service](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
       * [ ] [FindAll](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service-findAll)
