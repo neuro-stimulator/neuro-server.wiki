@@ -21,7 +21,7 @@ Description: process incomming IO event from stimulator
 ## Exceptions
 
 ## Workflow
-![Diagram workflow](https://raw.githubusercontent.com/stechy1/diplomka-backend/wiki/images/player/command/player-command-prepareNextExperimentRound.svg)
+![Diagram workflow](https://raw.githubusercontent.com/stechy1/diplomka-backend/wiki/images/player/command/player-command-processStimulatorIoData.svg)
 
 `canExperimentContinue` - check if there is at least one more round to play
  - if so, then the event will be replicated to client
