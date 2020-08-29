@@ -6,6 +6,11 @@ Description: process for creating new experiment
 ## Handler class
 `class ExperimentInsertHandler implements ICommandHandler<ExperimentInsertCommand, number>`
 
+## Dependencies
+* [ExperimentsService](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
+* CommandBus
+* EventBus
+
 ## Parameters
 | Name       	| Type       	| Mandatory 	|
 |------------	|------------	|-----------	|
