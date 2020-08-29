@@ -6,6 +6,11 @@ Description: process for updating existing experiment
 ## Handler class
 `class ExperimentUpdateHandler implements ICommandHandler<ExperimentUpdateCommand, void>`
 
+## Dependencies
+* [ExperimentsService](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
+* CommandBus
+* EventBus
+
 ## Parameters
 | Name       	| Type       	| Mandatory 	|
 |------------	|------------	|-----------	|
