@@ -6,6 +6,10 @@ Description: process for deleting existing experiment
 ## Handler class
 `class ExperimentDeleteHandler implements ICommandHandler<ExperimentDeleteCommand, void>`
 
+## Dependencies
+* [ExperimentsService](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
+* EventBus
+
 ## Parameters
 | Name         	| Type   	| Mandatory 	|
 |--------------	|--------	|-----------	|
