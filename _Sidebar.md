@@ -108,3 +108,37 @@
     * [ ] [ClearExperiment](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-clearExperiment)
     * [ ] [TogleLed](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-togleLed)
 </details>
+
+<details><summary>[[Experiment player]]</summary>
+
+  * [ ] [Controller](https://github.com/stechy1/diplomka-backend/wiki/Player-controller)
+    * [ ] [prepare](https://github.com/stechy1/diplomka-backend/wiki/Player-controller-prepare)
+  * [ ] [Facade](https://github.com/stechy1/diplomka-backend/wiki/Player-facade)
+    * [ ] [prepare](https://github.com/stechy1/diplomka-backend/wiki/Player-facade-prepare)
+  * [ ] [Commands](https://github.com/stechy1/diplomka-backend/wiki/Player-commands)
+    * [ ] [AppendExperimentResultData](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-appendExperimentResultData)
+    * [ ] [ExperimentResultClear](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-experimentResultClear)
+    * [ ] [ExperimentResultInitialize](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-experimentResultInitialize)
+    * [ ] [FillInitialIoData](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-fillInitialIoData)
+    * [ ] [PrepareExperimentPlayer](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-prepareExperimentPlayer)
+    * [ ] [PrepareNextExperimentRound](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-prepareNextExperimentRound)
+    * [ ] [ProcessStimulatorIoData](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-processStimulatorIoData)
+    * [ ] [StartNewExperimentRound](https://github.com/stechy1/diplomka-backend/wiki/Player-commands-startNewExperimentRound)
+  * [ ] [Events](https://github.com/stechy1/diplomka-backend/wiki/Player-events)
+    * [ ] [ClientConnected](https://github.com/stechy1/diplomka-backend/wiki/Player-events-clientConnected)
+    * [ ] [ExperimentCleared](https://github.com/stechy1/diplomka-backend/wiki/Player-events-experimentCleared)
+    * [ ] [ExperimentFinished](https://github.com/stechy1/diplomka-backend/wiki/Player-events-experimentFinished)
+    * [ ] [ExperimentInitialized](https://github.com/stechy1/diplomka-backend/wiki/Player-events-experimentInitialized)
+    * [ ] [ExperimentResultWasInitialized](https://github.com/stechy1/diplomka-backend/wiki/Player-events-experimentResultWasInitialized)
+  * [ ] [Queries](https://github.com/stechy1/diplomka-backend/wiki/Player-queries)
+    * [ ] [PlayerLocalConfiguration](https://github.com/stechy1/diplomka-backend/wiki/Player-queries-playerLocalConfiguration)
+  * [ ] [Sagas](https://github.com/stechy1/diplomka-backend/wiki/Player-sagas)
+    * [ ] [PlayerSage](https://github.com/stechy1/diplomka-backend/wiki/Player-sagas-playerSaga)
+  * [ ] [Service](https://github.com/stechy1/diplomka-backend/wiki/Player-service)
+    * [ ] [PlayerLocalConfiguration](https://github.com/stechy1/diplomka-backend/wiki/Player-service-playerLocalConfiguration)
+    * [ ] [CreateEmptyExperimentResult](https://github.com/stechy1/diplomka-backend/wiki/Player-service-createEmptyExperimentResult)
+    * [ ] [NextExperimentRound](https://github.com/stechy1/diplomka-backend/wiki/Player-service-nextExperimentRound)
+    * [ ] [ScheduleNextRound](https://github.com/stechy1/diplomka-backend/wiki/Player-service-scheduleNextRound)
+    * [ ] [ClearRunningExperimentResult](https://github.com/stechy1/diplomka-backend/wiki/Player-service-clearRunningExperimentResult)
+
+</details>
