@@ -6,6 +6,9 @@ Description: get multimedia for selected experiment
 ## Handler class
 `class ExperimentMultimediaHandler implements IQueryHandler<ExperimentMultimediaQuery, { audio: {}; image: {} }>`
 
+## Dependencies
+* [ExperimentsService](https://github.com/stechy1/diplomka-backend/wiki/Experiments-service)
+
 ## Parameters
 | Name       	| Type       	| Mandatory 	|
 |------------	|------------	|-----------	|
