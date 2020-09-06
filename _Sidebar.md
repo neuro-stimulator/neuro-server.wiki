@@ -75,12 +75,14 @@
     * [ ] [UpdateFirmware](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-updateFirmware)
     * [ ] [ExperimentAction](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-experimentAction)
     * [ ] [GetStimulatorState](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-getStimulatorState)
+    * [ ] [SetOutput](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-setOutput)
   * [ ] [Facade](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade)
     * [ ] [UpdateFirmware](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-updateFirmware)
     * [ ] [GetCurrentExperimentID](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-getCurrentExperimentID)
     * [ ] [DoAction](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-doAction)
     * [ ] [GetState](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-getState)
     * [ ] [GetLastKnowStimulatorState](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-getLastKnowStimulatorState)
+    * [ ] [SetOutput](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-facade-setOutput)
   * [ ] [Commands](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-commands)
     * [ ] [ExperimentUpload](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-experimentUpload)
     * [ ] [ExperimentSetup](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-experimentSetup)
@@ -90,6 +92,7 @@
     * [ ] [ExperimentClear](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-experimentClear)
     * [ ] [FirmwareUpdate](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-firmwareUpdate)
     * [ ] [StimulatorState](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-stimulatorState)
+    * [ ] [SetOutput](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-command-setOutput)
   * [ ] [Events](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-events)
     * [ ] [FirmwareUpdated](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-event-firmwareUpdated)
     * [ ] [StimulatorData](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-event-stimulatorData)
@@ -106,7 +109,7 @@
     * [ ] [PauseExperiment](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-pauseExperiment)
     * [ ] [FinishExperiment](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-finishExperiment)
     * [ ] [ClearExperiment](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-clearExperiment)
-    * [ ] [TogleLed](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-togleLed)
+    * [ ] [ToggleLed](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-service-toggleLed)
 </details>
 
 <details><summary>[[Experiment player]]</summary>
