@@ -71,7 +71,7 @@
 
 <details><summary>[[Stimulator]]</summary>
 
-  * [ ] [Controller](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller)
+  * [x] [Controller](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller)
     * [ ] [UpdateFirmware](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-updateFirmware)
     * [ ] [ExperimentAction](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-experimentAction)
     * [ ] [GetStimulatorState](https://github.com/stechy1/diplomka-backend/wiki/Stimulator-controller-getStimulatorState)
