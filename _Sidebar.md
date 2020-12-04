@@ -1,5 +1,5 @@
 <details><summary>[[Home]]</summary>
-
+  * [x] [Configuration](https://github.com/stechy1/diplomka-backend/wiki/Configuration)
 </details>
 
 <details><summary>[[Experiments]]</summary>
