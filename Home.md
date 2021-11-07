@@ -1,4 +1,4 @@
-Welcome to the diplomka-backend wiki!
+Welcome to the neuro-server wiki!
 
 This wiki will provide technical informations to backend part of system for neuroinformatics experiments.
 
